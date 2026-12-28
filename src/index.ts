@@ -1,7 +1,10 @@
 import baseX from "base-x";
 
+// ASCII-ordered alphabet: digit values increase with character code,
+// so lexicographic string order matches the encoded numeric order
+// (and therefore timestamp order). See issue #11.
 const baseAlpha =
-	"0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ";
+	"0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz";
 const base62 = baseX(baseAlpha);
 
 const TIME_LENGTH_IN_BYTES = 6;
